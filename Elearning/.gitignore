@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+
+# Rider
+.idea/
+
+# Others
+*.log
+*.db

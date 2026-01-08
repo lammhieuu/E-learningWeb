@@ -1,0 +1,23 @@
+# Visual Studio
+Elearning/.vs/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+
+# Rider
+.idea/
+
+# Others
+*.log
+*.db
+Elearning/Uploads/
+*.mp4
